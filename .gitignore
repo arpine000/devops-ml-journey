@@ -1,0 +1,14 @@
+data/
+logs/
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# secrets and local config (like appsettings.Development.json with real keys)
+.env
+# ML tooling (later days)
+mlruns/
+# editors / OS
+.vscode/
+.DS_Store
