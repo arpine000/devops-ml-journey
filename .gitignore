@@ -12,3 +12,4 @@ mlruns/
 # editors / OS
 .vscode/
 .DS_Store
+.ipynb_checkpoints/
